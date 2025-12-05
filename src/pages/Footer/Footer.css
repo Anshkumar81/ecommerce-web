@@ -1,0 +1,131 @@
+.footer-container {
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  padding: 60px 20px 25px;
+  color: white;
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  gap: 40px;
+  margin: auto;
+}
+
+.footer-section h2 {
+  font-size: 34px;
+  margin-bottom: 15px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #ffeb3b, #ffffff);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.footer-section h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  font-weight: 600;
+  position: relative;
+}
+
+.footer-section h3::after {
+  content: "";
+  width: 40px;
+  height: 3px;
+  background: #6a11cb;
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  border-radius: 2px;
+}
+
+.footer-section p {
+  opacity: 0.8;
+  max-width: 250px;
+}
+
+.footer-section ul {
+  list-style: none;
+}
+
+.footer-section ul li {
+  margin: 8px 0;
+  opacity: 0.85;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.footer-section ul li:hover {
+  transform: translateX(6px);
+  opacity: 1;
+  color: #ffeb3b;
+}
+
+/* Social icons */
+.footer-social {
+  display: flex;
+  margin-top: 18px;
+  gap: 15px;
+}
+
+.footer-social svg {
+  font-size: 26px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-social svg:hover {
+  transform: scale(1.2);
+  color: #ffeb3b;
+}
+
+/* Contact Area */
+.contact-section .contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0;
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+.contact-section svg {
+  font-size: 18px;
+  color: #ffeb3b;
+}
+
+.dev-name {
+  margin-top: 15px;
+  font-size: 14px;
+  opacity: 0.9;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #ffffff33;
+  opacity: 0.85;
+  font-size: 14px;
+}
+
+@media (max-width: 780px) {
+  .footer-content {
+    text-align: center;
+    justify-content: center;
+  }
+
+  .footer-section h3::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}

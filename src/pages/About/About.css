@@ -1,0 +1,67 @@
+/* Top Banner */
+.about-hero {
+  margin-top: 20px;
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.about-hero h1 {
+  font-size: 2.8rem;
+  font-weight: 600;
+}
+
+.about-hero p {
+  margin-top: 0.5rem;
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+
+/* Main Container */
+.about-wrapper {
+  max-width: 1100px;
+  margin: 3rem auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+/* Each Section */
+.about-section {
+  background: #fff;
+  padding: 2.5rem;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.about-section h2 {
+  font-size: 1.9rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+.about-section p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #555;
+}
+
+.about-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.about-section ul li {
+  padding: 0.6rem 0;
+  font-size: 1.05rem;
+  color: #444;
+  border-bottom: 1px solid #eee;
+}
+
+/* Owner Box */
+.owner-box {
+  border-left: 5px solid #007bff;
+}
